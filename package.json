@@ -10,6 +10,7 @@
   "dependencies": {
     "@astrojs/react": "latest",
     "@astrojs/check": "latest",
+    "@astrojs/node": "latest",
     "astro": "latest",
     "typescript": "latest",
     "react": "latest",
